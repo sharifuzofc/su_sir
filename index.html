@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My API Store</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/5ce97f4c3d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+      <h1>My API Store</h1>
+      <button class="btn">Sign Up</button>
+    </header>
+    <main>
+      <!--highlights section-->
+      <section id="highlights_section">
+        <h2>Apple Iphone 16 Pro Max</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi temporibus provident placeat molestias deserunt, amet, sequi animi tenetur tempore voluptatibus beatae corrupti. Repellat voluptatem sunt, ab incidunt aspernatur nemo nostrum?</p>
+        <div id="buy_now_button">
+          <button class="btn">Buy Now</button>
+        </div>
+      </section>
+      <!-- cover signal section -->
+      <section id="cover_image_section">
+        <img src="Assesst/Screenshot 2025-07-15 204431.png" alt="iphone_image">
+      </section>
+      <!-- search section -->
+      <section id="search_section">
+        <h2>Search Your Phone</h2>
+        <div id="search_container">
+           <div id="search_bar">
+            <i class="fa fa-solid fa-magnifying-glass"></i>
+            <input id="search_input_field" type="text" placeholder="Search Your Phone">
+
+           </div>
+           <div id="search_button">
+             <button onclick="handleSearch()" class="btn">Search</button>
+           </div>
+        </div>
+      </section>
+      <section id="loading_section">
+       <!-- this is a loading animation -->
+        <div id="loader_animation" class="loader hidden"></div>
+      </section>
+      <!-- card section -->
+       <section id="card_section">
+        <!-- card -->
+        <div class="card">
+           <div class="card_image">
+            <img src="Assesst/Screenshot 2025-07-15 204535.png" alt="Iphone Image">
+           </div>
+           <h3 class="card_title">Iphone 13 pro max</h3>
+           <p class="card_description">There are many variations of passages of available, but the majority have suffered</p>
+           <div class="card_price">
+            <span>$</span>
+            <span  id="card_item_price">999</span>
+           </div>
+           <div class="card_button">
+            <button class="btn">Show Details</button>
+           </div>
+        </div>
+        <!-- card -->
+        <div class="card">
+           <div class="card_image">
+            <img src="Assesst/Screenshot 2025-07-15 204638.png" alt="Iphone Image">
+           </div>
+           <h3 class="card_title">Iphone 13 pro max</h3>
+           <p class="card_description">There are many variations of passages of available, but the majority have suffered</p>
+           <div class="card_price">
+            <span>$</span>
+            <span  id="card_item_price">999</span>
+           </div>
+           <div class="card_button">
+            <button class="btn">Show Details</button>
+           </div>
+        </div>
+        <!-- card -->
+        <div class="card">
+           <div class="card_image">
+            <img src="Assesst/Screenshot 2025-07-15 204720.png" alt="Iphone Image">
+           </div>
+           <h3 class="card_title">Iphone 13 pro max</h3>
+           <p class="card_description">There are many variations of passages of available, but the majority have suffered</p>
+           <div class="card_price">
+            <span>$</span>
+            <span  id="card_item_price">999</span>
+           </div>
+           <div class="card_button">
+            <button class="btn">Show Details</button>
+           </div>
+        </div>
+         <!-- card -->
+        <div class="card">
+           <div class="card_image">
+            <img src="Assesst/Screenshot 2025-07-15 204755.png" alt="Iphone Image">
+           </div>
+           <h3 class="card_title">Iphone 13 pro max</h3>
+           <p class="card_description">There are many variations of passages of available, but the majority have suffered</p>
+           <div class="card_price">
+            <span>$</span>
+            <span  id="card_item_price">999</span>
+           </div>
+           <div class="card_button">
+            <button class="btn">Show Details</button>
+           </div>
+        </div>
+        <!-- card -->
+        <div class="card">
+           <div class="card_image">
+            <img src="Assesst/Screenshot 2025-07-15 204857.png" alt="Iphone Image">
+           </div>
+           <h3 class="card_title">Iphone 13 pro max</h3>
+           <p class="card_description">There are many variations of passages of available, but the majority have suffered</p>
+           <div class="card_price">
+            <span>$</span>
+            <span  id="card_item_price">999</span>
+           </div>
+           <div class="card_button">
+            <button class="btn">Show Details</button>
+           </div>
+        </div>
+        <!-- card -->
+        <div class="card">
+           <div class="card_image">
+            <img src="Assesst/Screenshot 2025-07-15 204945.png" alt="Iphone Image">
+           </div>
+           <h3 class="card_title">Iphone 13 pro max</h3>
+           <p class="card_description">There are many variations of passages of available, but the majority have suffered</p>
+           <div class="card_price">
+            <span>$</span>
+            <span  id="card_item_price">999</span>
+           </div>
+           <div class="card_button">
+            <button class="btn">Show Details</button>
+           </div>
+        </div>
+       </section>
+    </main>
+    <!-- footer section -->
+    <footer>
+        <section id="upper-footer-section">
+        <div>
+          <h2 style="font-size: 45px; margin-bottom: 10px">My API Store</h2>
+          <p style="color: #706f6f; font-size: 18px; font-weight: 600">
+            Learn How to use API Store
+          </p>
+        </div>
+
+        <div id="footer-social-icons">
+          <a href="">
+            <img src="Assesst/Screenshot 2025-07-15 205041.png" alt="facebook">
+          </a>
+          <a href="">
+            <img src="Assesst/Screenshot 2025-07-15 205121.png" alt="x">
+          </a>
+          <a href="">
+            <img src="Assesst/Screenshot 2025-07-15 205212.png" alt="instagram">
+          </a>
+
+          <button class="btn">Join Premium</button>
+        </div>
+      </section>
+
+      <!-- horizontal line -->
+      <section id="horizontal-line"></section>
+
+      <!-- footer links (bottom) -->
+      <section id="footer-nav">
+        <div>
+          <a href=""><span>Products</span></a>
+          <a href=""><span>Browse Jobs</span></a>
+          <a href=""><span>Remote Jobs</span></a>
+          <a href=""><span>Company Jobs</span></a>
+          <a href=""><span>Startup Jobs</span></a>
+        </div>
+        <div>
+          <a href=""><span>Products</span></a>
+          <a href=""><span>Browse Jobs</span></a>
+          <a href=""><span>Remote Jobs</span></a>
+          <a href=""><span>Company Jobs</span></a>
+          <a href=""><span>Startup Jobs</span></a>
+        </div>
+        <div style="text-align: left">
+          <a href=""><span>Products</span></a>
+          <a href=""><span>Browse Jobs</span></a>
+          <a href=""><span>Remote Jobs</span></a>
+          <a href=""><span>Company Jobs</span></a>
+          <a href=""><span>Startup Jobs</span></a>
+        </div>
+        <div style="text-align: right">
+          <a href=""><span>Products</span></a>
+          <a href=""><span>Browse Jobs</span></a>
+          <a href=""><span>Remote Jobs</span></a>
+          <a href=""><span>Company Jobs</span></a>
+          <a href=""><span>Startup Jobs</span></a>
+        </div>
+      </section>
+    </footer>
+    <script  src="./store.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: rgb(223, 209, 209);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 50px auto;
+
+}
+.btn{
+    background-color: rgb(44, 80, 226);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: none;
+}
+.btn:hover{
+    background-color: rgb(21, 21, 163);
+    cursor: pointer;
+    transition: 0.8s;
+}
+#highlights_section{
+    width: 70%;
+    margin: 50px auto;
+
+}
+#highlights_section > h2{
+    font-size: 50px;
+    text-align: center;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px rgb(216, 147, 147);
+}
+#highlights_section > p{
+    color: rgb(99, 96, 96);
+    text-align: center;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+
+}
+#buy_now_button{
+    display: flex;
+    justify-content: center;
+}
+#cover_image_section{
+   width: 50%; 
+   margin: 50px auto;
+}
+#cover_image_section img{
+  width: 80%;
+}
+#search_section{
+    width: 70%;
+    margin: 50px auto;
+    
+}
+#search_section > h2{
+    text-align: center;
+    margin-bottom: 25px;
+}
+#search_container{
+    width: 50%;
+    margin: 0 auto;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: rgb(233, 225, 167);
+    display: flex;
+}
+#search_bar{
+    width: 70%;
+}
+#search_bar > input[type="text"]{
+    padding: 15px;
+    border: none;
+    outline: none;
+    width: 60%;
+    background-color: rgb(233, 225, 167);
+}
+#search_button{
+    width: 80%;
+    display: flex;
+    justify-content: end;
+
+}
+#card_section{
+    width: 60%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: auto;
+}
+.card{
+    border: 1px solid grey;
+    border-radius: 10px;
+    padding: 20px;
+}
+.card_image{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.card_image:hover{
+    background-color: rgb(229, 175, 175);
+    transition: 0.8s;
+}
+.card_image img{
+    width: 70%;
+    height: 200px;
+}
+.card_title{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.card_description{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(117, 103, 108);
+}
+.card_price{
+    text-align: center;
+    font-weight: 600;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+.card_button{
+    width: 50%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+
+}
+#loading_section{
+   display: flex;
+   justify-content: center;
+   width: 70%;
+   margin: 0 auto;
+}
+.hidden{
+    display: none;
+}
+
+footer {
+    background-color: #0d6dfd15;
+    height: 300px;
+    padding: 150px;
+}
+#upper-footer-section {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+#horizontal-line {
+    border-top: 1px solid #cfcfcf;
+}
+#footer-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    margin-top: 50px;
+}
+
+#footer-nav div {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+#footer-nav div a {
+    text-decoration: none;
+    color: black;
+}
+#footer-social-icons {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+#footer-social-icons img {
+    width: 22px;
+    height: 22px;
+    margin-right: 20px;
+}
+.btn {
+    background-color: #0d6efd;
+    padding: 15px 30px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  --s: 64px;
+  width: var(--s);
+  aspect-ratio: 2;
+  --_g: #000 90%,#0000;
+  background: 
+    radial-gradient(farthest-side at bottom,var(--_g)) 0    calc(50% - var(--s)/16),
+    radial-gradient(farthest-side at top   ,var(--_g)) 0    calc(50% + var(--s)/16),
+    radial-gradient(farthest-side at bottom,var(--_g)) 50%  calc(50% - var(--s)/16),
+    radial-gradient(farthest-side at top   ,var(--_g)) 50%  calc(50% + var(--s)/16),
+    radial-gradient(farthest-side at bottom,var(--_g)) 100% calc(50% - var(--s)/16),
+    radial-gradient(farthest-side at top   ,var(--_g)) 100% calc(50% + var(--s)/16);
+  background-size: 25% 25%;
+  background-repeat: no-repeat;
+  animation: l13 1s infinite linear;
+}
+@keyframes l13 {
+    16.67% {background-position:0 0,0 100%,50% calc(50% - var(--s)/8),50% calc(50% + var(--s)/16),100% calc(50% - var(--s)/16),100% calc(50% + var(--s)/16)}
+    33.33% {background-position:0 0,0 100%,50% 0,50% 100%,100% calc(50% - var(--s)/16),100% calc(50% + var(--s)/16)}
+    50%    {background-position:0 0,0 100%,50% 0,50% 100%,100% 0,100% 100%}
+    66.67% {background-position:0 calc(50% - var(--s)/16),0 calc(50% + var(--s)/16),50% 0,50% 100%,100% 0,100% 100%}
+    83.33% {background-position:0 calc(50% - var(--s)/16),0 calc(50% + var(--s)/16),50% calc(50% - var(--s)/16),50% calc(50% + var(--s)/16),100% 0,100% 100%}
+}
